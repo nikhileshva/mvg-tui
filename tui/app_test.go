@@ -6,8 +6,8 @@ import (
 	"testing"
 
 	tea "github.com/charmbracelet/bubbletea"
-	mvg "github.com/nikhilesh/go-mvg"
-	"github.com/nikhilesh/mvg-tui/config"
+	mvg "github.com/nikhileshva/go-mvg"
+	"github.com/nikhileshva/mvg-tui/config"
 )
 
 type fakeAppAPI struct {

@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/charmbracelet/lipgloss"
-	mvg "github.com/nikhilesh/go-mvg"
+	mvg "github.com/nikhileshva/go-mvg"
 )
 
 // DepartureModel renders a departure board for a station.

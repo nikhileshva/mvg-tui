@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/nikhilesh/mvg-tui/cmd"
+	"github.com/nikhileshva/mvg-tui/cmd"
 )
 
 func main() {

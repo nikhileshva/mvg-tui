@@ -7,9 +7,9 @@ import (
 	"os"
 
 	tea "github.com/charmbracelet/bubbletea"
-	mvg "github.com/nikhilesh/go-mvg"
-	"github.com/nikhilesh/mvg-tui/config"
-	"github.com/nikhilesh/mvg-tui/tui"
+	mvg "github.com/nikhileshva/go-mvg"
+	"github.com/nikhileshva/mvg-tui/config"
+	"github.com/nikhileshva/mvg-tui/tui"
 	"github.com/spf13/cobra"
 )
 

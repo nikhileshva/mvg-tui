@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	tea "github.com/charmbracelet/bubbletea"
-	mvg "github.com/nikhilesh/go-mvg"
+	mvg "github.com/nikhileshva/go-mvg"
 )
 
 type fakeSearchAPI struct {

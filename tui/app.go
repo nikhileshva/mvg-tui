@@ -8,8 +8,8 @@ import (
 
 	"github.com/charmbracelet/bubbles/key"
 	tea "github.com/charmbracelet/bubbletea"
-	mvg "github.com/nikhilesh/go-mvg"
-	"github.com/nikhilesh/mvg-tui/config"
+	mvg "github.com/nikhileshva/go-mvg"
+	"github.com/nikhileshva/mvg-tui/config"
 )
 
 const refreshInterval = 30 * time.Second

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	mvg "github.com/nikhilesh/go-mvg"
+	mvg "github.com/nikhileshva/go-mvg"
 )
 
 func TestConnectionModel_Empty(t *testing.T) {

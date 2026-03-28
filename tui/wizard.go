@@ -7,8 +7,8 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
-	mvg "github.com/nikhilesh/go-mvg"
-	"github.com/nikhilesh/mvg-tui/config"
+	mvg "github.com/nikhileshva/go-mvg"
+	"github.com/nikhileshva/mvg-tui/config"
 )
 
 type wizardStep int

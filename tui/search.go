@@ -8,7 +8,7 @@ import (
 
 	"github.com/charmbracelet/bubbles/textinput"
 	tea "github.com/charmbracelet/bubbletea"
-	mvg "github.com/nikhilesh/go-mvg"
+	mvg "github.com/nikhileshva/go-mvg"
 )
 
 const debounceInterval = 300 * time.Millisecond

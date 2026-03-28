@@ -1,4 +1,4 @@
-module github.com/nikhilesh/mvg-tui
+module github.com/nikhileshva/mvg-tui
 
 go 1.25.5
 
@@ -6,7 +6,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/nikhilesh/go-mvg v0.0.0
+	github.com/nikhileshva/go-mvg v0.0.0
 	github.com/pelletier/go-toml/v2 v2.2.3
 	github.com/spf13/cobra v1.9.1
 )
@@ -37,4 +37,4 @@ require (
 	golang.org/x/text v0.3.8 // indirect
 )
 
-replace github.com/nikhilesh/go-mvg => ../go-mvg
+replace github.com/nikhileshva/go-mvg => ../go-mvg
